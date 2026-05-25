@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>Casa Segura</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <header class="comienzo">
+
+        <div class="logo">
+            <img src="logo.png" alt="Logo">
+        </div>
+
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="desastres.html">Desastres</a>
+            <a href="encuesta.html">Encuesta</a>
+            <a href="conocenos.html">Conócenos</a>
+        </nav>
+
+    </header>
+
+    <section class="hero">
+
+        <div class="texto">
+
+            <h1>
+                Infórmate.<br>
+                Prepárate.<br>
+                <span>Protege tu hogar.</span>
+            </h1>
+
+            <p>
+                Conoce los desastres naturales más comunes en el Perú,
+                responde encuestas y descubre qué tan vulnerable es tu hogar.
+            </p>
+
+            <div class="botones">
+                <a href="encuesta.html" class="btn verde">Haz la encuesta</a>
+                <a href="desastres.html" class="btn transparente">Conoce los desastres</a>
+            </div>
+
+        </div>
+
+    </section>
+    <section class="conoce-desastres">
+
+    <h1>Desastres naturales más comunes en el Perú</h1>
+    <p>Conócelos para estar mejor preparado</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h2>🏚️ Sismos</h2>
+            <p>Movimientos de la tierra que pueden causar daños estructurales.</p>
+            <a href="desastres.html">Más información →</a>
+        </div>
+
+        <div class="card">
+            <h2>⛰️ Huaycos</h2>
+            <p>Deslizamientos de tierra causados por lluvias intensas.</p>
+            <a href="desastres.html">Más información →</a>
+        </div>
+
+        <div class="card">
+            <h2>🌧️ Inundaciones</h2>
+            <p>Desbordes de ríos o acumulación de agua por lluvias.</p>
+            <a href="desastres.html">Más información →</a>
+        </div>
+
+        <div class="card">
+            <h2>🌊 Tsunamis</h2>
+            <p>Olas gigantes generadas por movimientos sísmicos.</p>
+            <a href="desastres.html">Más información →</a>
+        </div>
+
+        <div class="card">
+            <h2>☀️ Sequías</h2>
+            <p>Falta prolongada de lluvias que afecta cultivos y personas.</p>
+            <a href="desastres.html">Más información →</a>
+        </div>
+
+    </div>
+
+</section>
+<!-- BOTON CHAT -->
+<div class="chat-boton" id="abrir-chat">
+    💬
+</div>
+
+<!-- CHAT -->
+<div class="chat-container" id="chat">
+
+    <div class="chat-header">
+        Casa Segura Bot
+    </div>
+
+    <div class="chat-mensajes" id="mensajes">
+
+        <div class="bot">
+            Hola 👋 ¿En qué puedo ayudarte?
+        </div>
+
+    </div>
+
+    <div class="chat-input-area">
+
+        <input 
+        type="text" 
+        id="input-chat"
+        placeholder="Escribe un mensaje..."
+        >
+
+        <button id="enviar">
+            Enviar
+        </button>
+
+    </div>
+
+</div>
+
+<script src="chatbot.js"></script>
+ 
+</body>
+
+</html>
+        
+
+    
